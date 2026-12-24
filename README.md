@@ -4,7 +4,7 @@
 ![Course](https://img.shields.io/badge/Course-CS251-blue)
 ![Language](https://img.shields.io/badge/Language-C++-orange)
 ![Graphics](https://img.shields.io/badge/Graphics-OpenGL-green)
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 Repositorio del curso **CS251 – Computación Gráfica** de la  
 **Universidad Católica San Pablo – Escuela Profesional de Ciencia de la Computación**.
