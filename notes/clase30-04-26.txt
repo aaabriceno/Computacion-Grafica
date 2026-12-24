@@ -1,0 +1,38 @@
+Punto Pa
+Hacia donde mira
+Up vector pero de quien? de la camara
+calcular el up vector de la camara
+
+gluLookAt (ejex,ejey,ejez,centerx,centery,centerz, upx,upy,upz)
+
+
+a = Pa - C
+a se normlaiza
+
+w = a / |a|
+
+
+debo saber las coordenads de los puntos en favor de mi camara para establecer los limites
+
+trasladar al centro y rotar y luego regresarlo (pizza)
+
+necesito saber la rotacion que existe a travez de los vectores unitarios y  tmb un vector traslacion
+calcular la rotacion y luego la traslacion
+
+al vector que esta mal lo invertimos
+
+
+el sistema de coordenadas normalizado
+
+matriz de lookat en torno a la camara es
+
+la coordenada -ex, -ey,-ez es del Pa
+porque se invierte una camara cuuando llega a 90 grados en y 
+invierte los ejes por que pasa eso y como se solucionar
+
+interpolacion estudiar
+repeat
+mirrored_repeat
+clamp_to_Edge
+glamp_to_border
+

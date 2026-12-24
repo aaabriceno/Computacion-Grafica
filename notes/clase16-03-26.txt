@@ -1,0 +1,39 @@
+Clase 16/03/26
+Computación Gráfica
+
+
+GLFW: Crea entorno gráfico o control dentro de una ventana , pixel a pixel. Dibuja una proyeccion en la pantalla
+GLFW surge despues de FreeGlut
+GLAD: Es un multilenguaje generador de OpenGL, se conecta con el driver de la placa gráfica , se le da un listado a GLFW
+
+Fundamentos de la Computacion Gráfica
+- Representacion basica
+- Metodos numericos (aproximación numerica, promedio de vecinos, )
+- Percepcion
+- Radiometría y ligth transport
+- Sampling y aliasing
+
+Como se transforma un objeto 3d a 2d?
+- Donde esta el centro del cubo?
+	Punto (0,0)
+	Cubo es simétrico
+	Se necesita vertices y aristas
+	Unirlos , eso se llama primitivas (vertices, lineas y triangulos)
+	Primera coordenada: eje x
+	Segunda coordenada: eje y
+	Tercera coordenada: eje z -> z positivo alfrente, z negativo para alfondo
+	Computer vision: mano izquierda
+	Computacion grafica: mano derecha
+	SE necesita un mapa para poder dibujar
+	La relacion entre los vertices es lo que se necesita para dibujar
+Estrategia basica:
+	- Proceso de perder una coordenada, en el plano de una imagen osea de 3d a 2d
+	- debemos saber donde callo cada punto
+	Proyeccion en perspectiva:
+		- Camara pinhole
+		- Saber la pos de mi punto 3d
+		- Saber donde cae en la pared
+		- Los triangulos formados son proporcionales es decir triangulos 90° 
+		u = x/z ---- v = y/z
+Actividad:
+
