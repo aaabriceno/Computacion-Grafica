@@ -9,21 +9,27 @@
 Repositorio del curso **CS251 – Computación Gráfica** de la  
 **Universidad Católica San Pablo – Escuela Profesional de Ciencia de la Computación**.
 
-Este repositorio contiene **laboratorios, prácticas y notas** desarrollados durante el curso.
+Este repositorio contiene **notas de clase** y el enlace al **proyecto final** del curso.
 
 ---
 
 # 📚 Tabla de Contenidos
 
+- [Proyecto final](#-proyecto-final)
 - [Información del curso](#-información-del-curso)
 - [Descripción](#-descripción)
 - [Objetivos](#-objetivos)
 - [Contenido del curso](#-contenido-del-curso)
 - [Estructura del repositorio](#-estructura-del-repositorio)
-- [Tecnologías utilizadas](#-tecnologías-utilizadas)
-- [Evaluación](#-evaluación)
 - [Bibliografía](#-bibliografía)
-- [Autor](#-autor)
+
+---
+
+# 🚀 Proyecto final
+
+**[OpenGL 3D City Scene](https://github.com/aaabriceno/OpenGL-3D-City-Scene)**: ciudad 3D interactiva en C++17 y OpenGL 3.3, con tráfico, peatones, ciclo de día y noche y clima.
+
+Desarrollado por Anthony Briceño, Marcelo Torres y Diego Ramírez.
 
 ---
 
@@ -139,24 +145,14 @@ Se estudian tanto los **fundamentos matemáticos** como las **técnicas de imple
 
 # 📂 Estructura del repositorio
 
-```bash
-computer-graphics/
-│
+```
+Computacion-Grafica/
 ├── README.md
-│
-├── labs/
-│   ├── lab1/
-│   ├── lab2/
-│   ├── lab3/
-│
-├── assignments/
-│   ├── assignment1/
-│   ├── assignment2/
-│ 
-│
-├── notes/
-│
-└── resources/
-    ├── slides/
-    ├── papers/
-    ├── references/
+└── notes/      Notas de clase
+```
+
+---
+
+# 📖 Bibliografía
+
+- Ravi Ramamoorthi, *Foundations of Computer Graphics* (diapositivas de las clases en línea): repaso de matemática, transformaciones, vistas y OpenGL.
